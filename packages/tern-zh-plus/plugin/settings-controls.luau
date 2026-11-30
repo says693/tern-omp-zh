@@ -31,6 +31,10 @@ local function is0936(version)
     return version == "tern 0.9.36 (7123a24)"
 end
 
+local function is0939(version)
+    return version == "tern 0.9.39 (9ca0ebf)"
+end
+
 local function ariaScope(page)
     local label = page:sub(1, 1):upper() .. page:sub(2)
     return 'main#panel > .tn-stage > .pf.sheet > .pf-nav:has(> .pf-groups > .pf-group > .pf-items > .nav-row[aria-label="' .. label .. '"][aria-selected="true"]) + .pf-scroll > '
@@ -43,7 +47,7 @@ local function nthScope(page)
 end
 
 local function scope(page, version)
-    if is0928(version) or is0929(version) or is0930(version) or is0931(version) or is0933(version) or is0936(version) then return nthScope(page) or ariaScope(page) end
+    if is0928(version) or is0929(version) or is0930(version) or is0931(version) or is0933(version) or is0936(version) or is0939(version) then return nthScope(page) or ariaScope(page) end
     return ariaScope(page)
 end
 local function root(page, version) return scope(page, version) .. '.pf-doc > ' end
@@ -55,6 +59,7 @@ local modernPages930 = {}
 local modernPages931 = {}
 local modernPages933 = {}
 local modernPages936 = {}
+local modernPages939 = {}
 local cachedKey = nil
 local cachedCss = ""
 
@@ -91,8 +96,10 @@ loadPages(tern.plugin.dir .. "/settings-controls-0.9.30.tsv", modernPages930)
 loadPages(tern.plugin.dir .. "/settings-controls-0.9.31.tsv", modernPages931)
 loadPages(tern.plugin.dir .. "/settings-controls-0.9.33.tsv", modernPages933)
 loadPages(tern.plugin.dir .. "/settings-controls-0.9.36.tsv", modernPages936)
+loadPages(tern.plugin.dir .. "/settings-controls-0.9.39.tsv", modernPages939)
 
 local function pagesFor(version)
+    if is0939(version) then return modernPages939 end
     if is0931(version) then return modernPages931 end
     if is0936(version) then return modernPages936 end
     if is0933(version) then return modernPages933 end
@@ -173,7 +180,7 @@ local function live(page, snapshot, version, cx)
     }
     for name, relative in pairs(hints) do
         local hint = rows["@hint\t" .. name]
-        if hint and ((not is0930(version) and not is0931(version) and not is0933(version) and not is0936(version)) or not name:match("^agent%-")) then
+        if hint and ((not is0930(version) and not is0931(version) and not is0933(version) and not is0936(version) and not is0939(version)) or not name:match("^agent%-")) then
             local selector = root(page, version) .. relative
             local wrapping = name:match("%-status$") and 'nowrap' or 'normal'
             table.insert(rules, selector .. '{font-size:0!important;white-space:' .. wrapping .. ';}')

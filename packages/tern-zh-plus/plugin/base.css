@@ -64,3 +64,16 @@ button.tb-files > span.lbl::before {
   display: inline-block;
   white-space: nowrap;
 }
+
+/* Stacked rows (0.9.39): keep the hidden label column full-width so its
+   translated help wraps across the row instead of one character per line. */
+main#panel > .tn-stage > .pf.sheet .pf-row.stack {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+}
+main#panel > .tn-stage > .pf.sheet .pf-row.stack > .pf-lbl {
+  width: 100% !important;
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+}

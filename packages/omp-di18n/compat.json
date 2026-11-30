@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "package": "omp-di18n",
-  "payloadVersion": "0.2.0",
+  "payloadVersion": "0.2.1",
   "host": {
     "omp": {
       "range": ">=19.0.0 <20.0.0",
@@ -9,9 +9,10 @@
         "19.0.0",
         "19.0.1",
         "19.1.1",
-        "19.2.1"
+        "19.2.1",
+        "19.3.0"
       ]
     }
   },
-  "notes": "omp 19.0–19.1 patch the pi-tui component classes. omp 19.2 replaced them with the reactive @oh-my-pi/pi-tui surface, whose module namespace cannot be patched, so the payload falls back to translating the rendered terminal stream without changing column widths. 20.x is untested."
+  "notes": "omp 19.0–19.1 patch the pi-tui component classes. omp 19.2 replaced them with the reactive @oh-my-pi/pi-tui surface, whose module namespace cannot be patched, so the payload falls back to translating the rendered terminal stream without changing column widths. 19.3 adds the fullscreen transcript, model presets, GitLab and the new settings; its new labels, help and config descriptions are in the dictionary. 20.x is untested."
 }

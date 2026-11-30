@@ -1,0 +1,75 @@
+/* Tern 0.9.39 (9ca0ebf): exact paths verified against the settings DOM.
+ * Translations are matched by source text, not by the previous build's row positions. */
+
+/* Agents */
+.pf-doc > header:nth-of-type(1)>h1:nth-of-type(1).pf-title{font-size:0!important;}
+.pf-doc > header:nth-of-type(1)>h1:nth-of-type(1).pf-title::before{content:"智能体";font-size:18px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Default */
+.pf-doc > section:nth-of-type(1)>h2:nth-of-type(1).pf-sec-t{font-size:0!important;}
+.pf-doc > section:nth-of-type(1)>h2:nth-of-type(1).pf-sec-t::before{content:"默认";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Agent */
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"智能体";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* What agent blocks (Ctrl+Shift+A) run. */
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"设置 Ctrl+Shift+A 新建的智能体区块运行的程序。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Agent opens */
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"智能体打开位置";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Where a new agent block goes. */
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"新建智能体区块的位置。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Notifications */
+.pf-doc > section:nth-of-type(2)>h2:nth-of-type(1).pf-sec-t{font-size:0!important;}
+.pf-doc > section:nth-of-type(2)>h2:nth-of-type(1).pf-sec-t::before{content:"通知";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Needs attention */
+.pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
+.pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"需要处理";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* While Tern is in the background, an agent waiting for you (blocked or asking) posts a system notification. */
+.pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
+.pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"Tern 在后台时，等待你的智能体（受阻或提问）会发出系统通知。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Turn finished */
+.pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
+.pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"本轮结束";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* While Tern is in the background, an agent finishing or failing its turn posts a system notification. */
+.pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
+.pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"Tern 在后台时，智能体完成本轮任务或本轮执行失败都会发出系统通知。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* ACP chats */
+.pf-doc > section:nth-of-type(3)>h2:nth-of-type(1).pf-sec-t{font-size:0!important;}
+.pf-doc > section:nth-of-type(3)>h2:nth-of-type(1).pf-sec-t::before{content:"ACP 聊天";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Open agent commands as ACP chats */
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"以 ACP 聊天打开智能体";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Typing claude, codex or copilot in a new Tern shell opens it in Tern's chat over ACP; the first one asks once. `command claude` runs its own interface. */
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"在新 Tern Shell 中输入 claude、codex 或 copilot 会通过 ACP 在 Tern 聊天中打开；首次会询问一次。`command claude` 运行其自带界面。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Show Claude's thinking */
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"显示 Claude 的思考摘要";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Claude's chat shows a summary of its reasoning as it works. */
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"Claude 聊天在工作时显示推理摘要。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Custom agents */
+.pf-doc > section:nth-of-type(4)>h2:nth-of-type(1).pf-sec-t{font-size:0!important;}
+.pf-doc > section:nth-of-type(4)>h2:nth-of-type(1).pf-sec-t::before{content:"自定义智能体";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Agents */
+.pf-doc > section:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
+.pf-doc > section:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"智能体";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Commands that speak ACP over stdio. */
+.pf-doc > section:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
+.pf-doc > section:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"通过标准输入输出使用 ACP 协议的命令。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* No custom agents. */
+.pf-doc > section:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).kit-empty-body{font-size:0!important;}
+.pf-doc > section:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).kit-empty-body::before{content:"尚未添加自定义智能体。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* MCP servers */
+.pf-doc > section:nth-of-type(5)>h2:nth-of-type(1).pf-sec-t{font-size:0!important;}
+.pf-doc > section:nth-of-type(5)>h2:nth-of-type(1).pf-sec-t::before{content:"MCP 服务器";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Servers */
+.pf-doc > section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
+.pf-doc > section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"服务器";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Tools agents get in Tern's chat. */
+.pf-doc > section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
+.pf-doc > section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"智能体在 Tern 聊天中可用的工具。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* No MCP servers. */
+.pf-doc > section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).kit-empty-body{font-size:0!important;}
+.pf-doc > section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1).kit-empty-body::before{content:"尚未添加 MCP 服务器。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
