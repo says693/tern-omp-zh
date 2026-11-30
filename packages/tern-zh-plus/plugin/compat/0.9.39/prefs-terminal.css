@@ -39,7 +39,7 @@
 .pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"每个终端保留的行数，压缩存储在会话服务和窗口内存中；调低会立即释放最早的内容，清空会释放全部。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Programs */
 .pf-doc > section:nth-of-type(2)>h2:nth-of-type(1).pf-sec-t{font-size:0!important;}
-.pf-doc > section:nth-of-type(2)>h2:nth-of-type(1).pf-sec-t::before{content:"支持 Tern Surface Protocol（omp）的程序绘制原生视图。";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > section:nth-of-type(2)>h2:nth-of-type(1).pf-sec-t::before{content:"程序";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Native program surfaces */
 .pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
 .pf-doc > section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"原生程序界面";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
@@ -105,13 +105,13 @@
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"提示符片段使用彩色方块或彩色文字显示。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Shape */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
-.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"光标形状";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"提示符形状";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
 /* How blocks end and divide. */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"区块如何结束和分隔。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Frame */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
-.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"帧等待显示器刷新。";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"边框";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Lines tying the bar to the input line below it. */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"设置连接提示栏与输入行的边框。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
@@ -144,7 +144,7 @@
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"各片段之间显示的内容。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Git */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
-.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"Git 流程";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"Git 配置";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
 /* How the branch and its changes read. */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"设置 Git 分支和改动的显示方式。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
@@ -156,7 +156,7 @@
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"设置提示符显示工作目录的范围。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Icons */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
-.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"用程序图标替代标签、区块行和暂存卡片上的原图标：program=icon 键值对（codex=provider-openai、nvim=sparkle），按程序（codex、vim、shell）或其命令（nvim、npm）匹配。";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"图标";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Segment icons, or words and plain text. */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"选择提示符使用图标或纯文本。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}

@@ -3691,3 +3691,6 @@
 /* In git blocks and the Files pane's Changes and Refs tabs. · git.discard_file */
 .pf-doc > section:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(29)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
 .pf-doc > section:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(29)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"在 Git 区块以及文件面板的“更改”与“引用”标签页中。 · git.discard_file";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Shortcut list hint */
+.pf-doc > section:nth-of-type(4)>div:nth-of-type(1)>p:nth-of-type(1).tn-pf-hint{font-size:0!important;}
+.pf-doc > section:nth-of-type(4)>div:nth-of-type(1)>p:nth-of-type(1).tn-pf-hint::before{content:"鼠标移到下方命令上，点击 + 录入快捷键，点击按键上的 × 移除。依次按下的键可组成快捷键序列，也支持单独按修饰键，例如连按两次 ⌘。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}

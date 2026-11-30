@@ -147,7 +147,7 @@
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"程序切换光标形状时的动画。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
 /* In terminals */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
-.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"终端中的输入法";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"用于终端";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Terminal panes take this cursor. */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"终端区块使用此光标效果。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
@@ -159,7 +159,7 @@
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"omp 的聊天输入框也使用此效果。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
 /* In editors */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
-.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"编辑器中的输入法";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"用于编辑器";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
 /* File blocks take it while editing code, text and Markdown. */
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
 .pf-doc > section:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"文件编辑器也使用此效果。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
@@ -279,7 +279,7 @@
 .pf-doc > section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"将区块内 tmux 的状态栏绘制为 Tern 风格的会话和窗口列表，可单击切换 tmux 窗口。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Programs */
 .pf-doc > section:nth-of-type(6)>h2:nth-of-type(1).pf-sec-t{font-size:0!important;}
-.pf-doc > section:nth-of-type(6)>h2:nth-of-type(1).pf-sec-t::before{content:"支持 Tern Surface Protocol（omp）的程序绘制原生视图。";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > section:nth-of-type(6)>h2:nth-of-type(1).pf-sec-t::before{content:"程序";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Chat style */
 .pf-doc > section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t{font-size:0!important;}
 .pf-doc > section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1).t::before{content:"聊天布局";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
@@ -364,3 +364,6 @@
 /* Columns per tab in code and diffs. */
 .pf-doc > section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2).h{font-size:0!important;min-width:100%!important;display:block!important;}
 .pf-doc > section:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2).h::before{content:"代码和差异视图中一个 Tab 占用的列数。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}
+/* Theme preview hint */
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(1).tn-pf-hint{font-size:0!important;}
+.pf-doc > section:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(1).tn-pf-hint::before{content:"鼠标悬停可预览主题，单击即可应用，按住可查看整个窗口的效果。";font-size:12px;display:inline-block;line-height:1.45;white-space:normal;}

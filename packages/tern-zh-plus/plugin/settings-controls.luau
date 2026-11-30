@@ -98,6 +98,21 @@ loadPages(tern.plugin.dir .. "/settings-controls-0.9.33.tsv", modernPages933)
 loadPages(tern.plugin.dir .. "/settings-controls-0.9.36.tsv", modernPages936)
 loadPages(tern.plugin.dir .. "/settings-controls-0.9.39.tsv", modernPages939)
 
+local footnotes939 = {}
+local function loadFootnotes(path, target)
+    local ok, source = pcall(tern.fs.read, path, 1024 * 1024)
+    if not ok or not source then return end
+    for line in source:gmatch("[^\r\n]+") do
+        local row = fields(line)
+        if #row == 3 then
+            target[row[1]] = target[row[1]] or {}
+            table.insert(target[row[1]], { selector = row[2], text = row[3] })
+        end
+    end
+end
+
+loadFootnotes(tern.plugin.dir .. "/footnotes-0.9.39.tsv", footnotes939)
+
 local function pagesFor(version)
     if is0939(version) then return modernPages939 end
     if is0931(version) then return modernPages931 end
@@ -134,6 +149,14 @@ local function fixed(page, version)
     local rules = {}
     for _, definition in ipairs(pagesFor(version)[page] or {}) do
         if definition.mode == "fixed" then addLabel(rules, page, definition, labels[definition.source], version) end
+    end
+    if is0939(version) then
+        for _, note in ipairs(footnotes939[page] or {}) do
+            local selector = root(page, version) .. note.selector
+            table.insert(rules, selector .. '{font-size:0!important;}')
+            table.insert(rules, selector .. ' > *{font-size:0!important;}')
+            table.insert(rules, selector .. '::after{content:' .. tern.json.encode(note.text) .. ';font-size:12px;display:inline-block;line-height:16px;white-space:normal;}')
+        end
     end
     local css = table.concat(rules, "\n")
     fixedCache[key] = css

@@ -1,0 +1,86 @@
+general	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(1)	资源管理器集成：关闭后会移除这些菜单项。
+general	section:nth-of-type(7)>div:nth-of-type(2)>p:nth-of-type(1)	自动更新：关闭后，Tern 仅在你选择“检查更新”时检查，下载的版本也只会在你选择“重启以安装更新”时安装。
+agents	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	智能体打开位置：选择“替换”时，如果标签页里只有一个正在提示符处空闲的 Shell 区块，就替换它；否则分屏打开。
+agents	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	需要处理：单击通知会跳到对应智能体的区块。
+agents	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)	显示 Claude 的思考摘要：在环境变量中设置 MAX_THINKING_TOKENS=0 可关闭思考。
+agents	section:nth-last-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	智能体：环境变量在 settings.json 中设置。
+agents	section:nth-last-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	服务器：环境变量和请求头在 settings.json 中设置；${VAR} 会读取环境变量。
+appearance	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	终端字体：旁边的设置项控制终端网格以及编辑器、差异和聊天中代码的字号（Ctrl+Shift+= 和 Ctrl+Shift+− 会同时调整它和界面字号）。
+appearance	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(2)	代码字体：留空时，编辑器沿用终端字体，其余使用内置的 Ioskeley Mono Term。
+appearance	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(3)	界面字体：旁边的设置项控制窗口其余部分的字号，包括标签页、菜单、区块和设置。
+appearance	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(4)	字符宽度：字母本身的大小保持不变。
+appearance	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(5)	文字像素对齐：关闭后，字母会落在四分之一像素的位置。
+appearance	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(6)	响铃波纹：关闭时，区块边缘会闪烁。
+appearance	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(7)	显像管关机：关闭时，窗口淡出。
+appearance	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)	鼠标指针：可点击的链接仍会显示手形指针。
+appearance	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(1)	标签页滑动切换：单击和按键始终立即切换；关闭后，滑动也会立即切换。
+appearance	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(2)	使用系统标题栏：部分 Linux 桌面环境（GNOME）没有可用的系统标题栏。
+appearance	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(3)	程序图标：同一程序若有插件提供的图标，则优先使用；可在 settings.json 中配置 program_icons。
+appearance	section:nth-of-type(5)>div:nth-of-type(2)>p:nth-of-type(1)	区块标题栏：除非组件栏包含“目录”组件，否则标题栏还会显示目录和分支。
+appearance	section:nth-of-type(5)>div:nth-of-type(2)>p:nth-of-type(2)	淡化未聚焦的区块：关闭后，所有区块都保持完整对比度。
+appearance	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(1)	欢迎动画：选择“随机”时，每次启动 Tern 都会随机选择一种。
+appearance	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(2)	展开思考过程：进行中的思考仍会显示转圈动画和计时。
+appearance	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(3)	保持输入框展开：关闭后，输入框折叠为一行（显示会话名称、未发送的草稿和用量），把空间让给对话。
+appearance	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(4)	智能体托盘：关闭后，它们会像托盘出现之前那样显示：在输入框上方显示运行中的智能体和任务数量，单击可打开智能体或任务列表。运行中的会话会立即切换。
+appearance	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(5)	输入框显示方式：Markdown 会按最终阅读效果显示，类似 Notion：粗体、代码、链接、标题、列表和引用只在光标进入时显示标记。纯文本则原样显示每个字符。
+appearance	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(6)	Markdown 标题：选择“自动”时跟随聊天布局：阅读布局使用“大字号”，时间线布局和控制台布局使用“标注”。
+appearance	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(7)	代码自动换行：关闭后，长行保持在一行内，区块可横向滚动。
+appearance	section:nth-of-type(6)>div:nth-of-type(2)>p:nth-of-type(8)	代码修改对比：选择“分栏”时，区块足够宽就会把新旧内容并排显示。
+terminal	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	平滑滚动：关闭后，滚动立即生效，终端按整行滚动。触控板直接跟随手指，处理鼠标的程序保留自己的滚动方式。
+terminal	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(2)	边缘弹性滚动：关闭后，滚动到边缘就会停止。
+terminal	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(3)	滚动条：选择“自动”时，滚动过程中或指针靠近右边缘时显示。
+terminal	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(4)	终端历史行数：崩溃恢复会保存每个终端最新的 2 MiB 内容。
+terminal	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	原生程序界面：关闭后，程序按字符单元格绘制。
+terminal	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(2)	超长输出折叠阈值：选择“从不”时，保留每一行。
+terminal	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(3)	原生输入框编辑：关闭或在 Vim 模式下，所有按键都发送给程序。
+terminal	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(4)	聊天中的自动更正：关闭后，输入内容按原样写入。
+terminal	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)	原生命令提示符：应用于新建区块。
+terminal	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(2)	使用预设：选择预设会把各部分恢复为该预设自己的设置。你的 p10k 配置仅在 zsh 运行 powerlevel10k 时生效；其余部分适用于 zsh、bash、fish、nushell 和 PowerShell，无需安装任何东西。
+terminal	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(3)	提示符形状：应用于方块填充。
+terminal	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(4)	边框末端：启用边框时生效。
+terminal	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(5)	分隔符：应用于文字填充。
+terminal	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(6)	提示符组件：拖动可重新排序，或将组件移到另一侧。会立即应用到所有区块。
+terminal	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(7)	折叠之前的提示符：关闭后，每个提示栏会保留一份淡色副本。
+terminal	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(1)	允许程序复制到剪贴板：程序永远不会读取剪贴板。
+databases	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	恢复时重新打开数据库：关闭后，数据库会等待你选择“打开”。
+databases	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	文件类型：多个模式用空格分隔。
+databases	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(1)	字体：留空使用 Tern 的等宽字体。
+databases	section:nth-of-type(5)>div:nth-of-type(2)>p:nth-of-type(1)	NULL 单元格：留空则沿用主题的颜色。
+databases	section:nth-of-type(5)>div:nth-of-type(2)>p:nth-of-type(2)	BLOB 单元格：留空则沿用主题的颜色。
+databases	section:nth-of-type(5)>div:nth-of-type(2)>p:nth-of-type(3)	普通单元格：留空则沿用主题的颜色。
+databases	section:nth-of-type(5)>div:nth-of-type(2)>p:nth-of-type(4)	格式化单元格：留空则沿用主题的颜色。
+databases	section:nth-of-type(8)>div:nth-of-type(2)>p:nth-of-type(1)	字体：留空使用 Tern 的等宽字体。
+databases	section:nth-of-type(8)>div:nth-of-type(2)>p:nth-of-type(2)	使用 Tab 缩进：关闭后，插入空格。
+databases	section:nth-of-type(8)>div:nth-of-type(2)>p:nth-of-type(3)	左右并排结果：关闭后，结果显示在下方。
+databases	section:nth-of-type(9)>div:nth-of-type(2)>p:nth-of-type(1)	允许从 SQL 加载扩展：仅对信任的数据库开启。
+notebooks	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	本机 Python 解释器：留空则为每个笔记本单独选择。远程主机上的笔记本会在对应主机上选择。
+notebooks	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)	代码自动换行：Markdown 单元格始终换行。
+notebooks	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(1)	图表格式：应用于更改后启动的内核。
+notebooks	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(2)	交互式 HTML 输出：关闭后，以静态方式显示。
+carly	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	模型：Carly 使用你在 omp 中登录的账号。
+carly	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	语音：留空则使用 omp 的语音。语音功能需要 omp 已登录 ChatGPT（Codex），或将 omp 的 live.endpoint 设置为自己的实时服务器。
+carly	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(2)	启动时使用语音：无论此设置如何，在空输入框中点击麦克风或按 ↵ 都可开启或关闭语音。
+carly	section:nth-of-type(3)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(1)>div:nth-of-type(6)>p:nth-of-type(1)	检查间隔：清单为空时不会运行任何检查。
+keyboard	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	样式：全局快捷键 › 快捷终端可显示和隐藏它；`tern quick` 命令也可以。 · quick_style
+keyboard	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)	终端中的输入法：关闭后，按键直接输入键盘布局中的字符；Android 键盘也会立即输入每个键，而不是等整词完成后再上屏。 · terminal_ime
+git	section:nth-of-type(12)>div:nth-of-type(2)>p:nth-of-type(1)	模型：留空则使用 omp 的 commit 角色，没有时使用 smol 角色。
+plugins	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	加载插件：关闭后不加载任何插件。
+sessions	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	显示在系统托盘：托盘菜单中也有“停止会话”。
+sessions	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	单击其他会话的标签页：选择“保持”时，需要双击才会切换；会话切换器（Ctrl+Shift+Space）和收件箱始终会切换。
+sessions	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)	重新连接远程主机：关闭后，主机仍会保留：可在“设置 › 主机”中选择连接。本机会话始终会恢复，由会话服务保留。
+sessions	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(1)	关闭前确认：只有在有程序忙碌（运行命令、智能体处理中、编辑器）时才会询问；空闲的 Shell 和智能体会立即关闭。锁定会话无论如何都会拒绝关闭。
+sessions	section:nth-of-type(4)>div:nth-of-type(2)>p:nth-of-type(2)	关闭空会话：锁定会话、含暂存区块的会话以及最后一个会话会保留。
+hosts	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	共享会话：关闭后，共享服务会拒绝启动；连接其他主机不受影响。手机和其他电脑目前还无法连接到 Windows。
+hosts	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)	连接通知：关闭后，或对使用铃铛静音的主机，仅通过状态显示；你主动发起的连接仍会说明失败原因。
+hosts	section:nth-of-type(5)>div:nth-of-type(2)>p:nth-of-type(1)	发送我的模型登录信息：会轮换登录令牌的提供方可能在机器刷新令牌后将此电脑登出
+advanced	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	渲染器：选择“自动”会使用显卡，并在显卡无响应时停止使用。重启后生效。
+advanced	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(2)	抗锯齿：文字保留自身的平滑效果。
+advanced	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(3)	多重采样抗锯齿：会降低到 GPU 支持的采样数。
+advanced	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(4)	帧率：在快速显示器上选择较低值可降低功耗；它会向下取整为显示器刷新率的均分，例如在 165 Hz 显示器上选择 60 时实际绘制 55 帧。
+advanced	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(5)	垂直同步：关闭后会立即显示每一帧：稍快一些，但可能出现画面撕裂。不会改变帧率。
+advanced	section:nth-of-type(2)>div:nth-of-type(2)>p:nth-of-type(1)	settings.json：重新加载会应用手工修改。
+advanced	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(1)	发送崩溃报告：报告也会保存在日志目录中。
+advanced	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(2)	主题目录：目录不存在时会创建。
+advanced	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(3)	语法目录：目录不存在时会创建；修改在重启后生效。
+advanced	section:nth-of-type(3)>div:nth-of-type(2)>p:nth-of-type(4)	omp 目录：留空则使用 omp 自己会选择的目录。
+appearance	section:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)	跟随 omp：来自 omp 的默认配置（~/.omp\agent）。

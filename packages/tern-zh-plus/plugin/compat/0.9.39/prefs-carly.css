@@ -3,7 +3,7 @@
 
 /* Carly */
 .pf-doc > header:nth-of-type(1)>h1:nth-of-type(1).pf-title{font-size:0!important;}
-.pf-doc > header:nth-of-type(1)>h1:nth-of-type(1).pf-title::before{content:"Carly 按此间隔检查 HEARTBEAT.md，仅在需要你时发声。";font-size:18px;display:inline-block;line-height:1.45;white-space:normal;}
+.pf-doc > header:nth-of-type(1)>h1:nth-of-type(1).pf-title::before{content:"Carly";font-size:18px;display:inline-block;line-height:1.45;white-space:normal;}
 /* Agent */
 .pf-doc > section:nth-of-type(1)>h2:nth-of-type(1).pf-sec-t{font-size:0!important;}
 .pf-doc > section:nth-of-type(1)>h2:nth-of-type(1).pf-sec-t::before{content:"智能体";font-size:13px;display:inline-block;line-height:1.45;white-space:normal;}
