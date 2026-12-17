@@ -1,3 +1,11 @@
+> [!WARNING]
+> **本仓库已归档停止维护（Archived / Deprecated）**
+>
+> - **Tern**：Tern `0.9.40+` 已内置官方简体中文支持，上游 [`losewayy/tern-zh-cn`](https://github.com/losewayy/tern-zh-cn) 已于 `2026-12-04` 归档，不再需要第三方汉化插件或本 CLI。
+> - **omp**：请直接安装上游 [`losewayy/omp-di18n`](https://github.com/losewayy/omp-di18n)，无需通过本仓库中转：
+>   - 在 omp 内执行：`/marketplace add losewayy/omp-di18n`
+>   - 或通过 CLI 安装：`omp plugin install github:losewayy/omp-di18n`
+
 # Tern / omp 中文本地化（npm 包 + 安装 CLI）
 
 本仓库把两套现有汉化拆成可独立发布的 npm 包，并提供一个无第三方依赖的安装/监测 CLI：
